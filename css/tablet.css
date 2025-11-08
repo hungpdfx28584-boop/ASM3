@@ -1,0 +1,30 @@
+@media (max-width: 992px) {
+  .profile-pic {
+    display: none;
+  }
+
+  .additional-info {
+    padding: 20px;
+    gap: 10px;
+  }
+
+  .job-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .certificates {
+    max-width: 100%;
+  }
+
+  .cert-item {
+    display: block;
+  }
+
+  .projects-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 24px;
+    padding: 16px;
+  }
+}

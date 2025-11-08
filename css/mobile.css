@@ -1,0 +1,19 @@
+@media (max-width: 768px) {
+  .nav-item {
+    display: block;
+    margin: 4px 0;
+  }
+
+  .additional-info {
+    display: block;
+  }
+
+  .job-info {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .cert-grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
