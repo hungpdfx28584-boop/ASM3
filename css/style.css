@@ -427,6 +427,8 @@ p {
 
 .contacts {
   display: flex;
+  align-items: center;
+  flex-direction: column;
   justify-content: center;
   gap: 80px;
   background-color: #f0f0f0;
@@ -485,7 +487,11 @@ p {
 .View-more {
   text-align: center;
   width: 20%;
-  background: rgba(0, 123, 255, 0.9);
+  background-color: #007bff; /* Bootstrap blue */
+  color: white;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 30px;
   display: none;
 }
 
@@ -495,4 +501,8 @@ p {
 
 .box:hover .View-more {
   display: block;
+}
+
+.copyright {
+  text-align: center;
 }
